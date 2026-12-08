@@ -1,0 +1,668 @@
+/* ===== TABLE [catalog].[Categories] ===== */
+-- 1 | [CategoryID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [catalog].[Categories] ===== */
+-- 2 | [CategoryName] nvarchar(100) NOT NULL
+
+/* ===== TABLE [catalog].[Categories] ===== */
+-- 3 | [Description] nvarchar(500) NULL
+
+/* ===== TABLE [catalog].[Categories] ===== */
+-- 4 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [catalog].[Products] ===== */
+-- 1 | [ProductID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [catalog].[Products] ===== */
+-- 2 | [CategoryID] int NOT NULL
+
+/* ===== TABLE [catalog].[Products] ===== */
+-- 3 | [SupplierID] int NOT NULL
+
+/* ===== TABLE [catalog].[Products] ===== */
+-- 4 | [SKU] varchar(50) NOT NULL
+
+/* ===== TABLE [catalog].[Products] ===== */
+-- 5 | [ProductName] nvarchar(150) NOT NULL
+
+/* ===== TABLE [catalog].[Products] ===== */
+-- 6 | [UnitPrice] decimal(12,2) NOT NULL
+
+/* ===== TABLE [catalog].[Products] ===== */
+-- 7 | [IsActive] bit NOT NULL DEFAULT ((1))
+
+/* ===== TABLE [catalog].[Products] ===== */
+-- 8 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [catalog].[Suppliers] ===== */
+-- 1 | [SupplierID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [catalog].[Suppliers] ===== */
+-- 2 | [SupplierName] nvarchar(150) NOT NULL
+
+/* ===== TABLE [catalog].[Suppliers] ===== */
+-- 3 | [ContactEmail] nvarchar(255) NULL
+
+/* ===== TABLE [catalog].[Suppliers] ===== */
+-- 4 | [Phone] varchar(20) NULL
+
+/* ===== TABLE [catalog].[Suppliers] ===== */
+-- 5 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [customers].[Addresses] ===== */
+-- 1 | [AddressID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [customers].[Addresses] ===== */
+-- 2 | [CustomerID] int NOT NULL
+
+/* ===== TABLE [customers].[Addresses] ===== */
+-- 3 | [AddressLine] nvarchar(200) NOT NULL
+
+/* ===== TABLE [customers].[Addresses] ===== */
+-- 4 | [City] nvarchar(100) NOT NULL
+
+/* ===== TABLE [customers].[Addresses] ===== */
+-- 5 | [StateProvince] nvarchar(100) NULL
+
+/* ===== TABLE [customers].[Addresses] ===== */
+-- 6 | [PostalCode] nvarchar(20) NULL
+
+/* ===== TABLE [customers].[Addresses] ===== */
+-- 7 | [Country] nvarchar(100) NOT NULL
+
+/* ===== TABLE [customers].[Addresses] ===== */
+-- 8 | [IsDefault] bit NOT NULL DEFAULT ((0))
+
+/* ===== TABLE [customers].[Addresses] ===== */
+-- 9 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [customers].[Customers] ===== */
+-- 1 | [CustomerID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [customers].[Customers] ===== */
+-- 2 | [FirstName] nvarchar(50) NOT NULL
+
+/* ===== TABLE [customers].[Customers] ===== */
+-- 3 | [LastName] nvarchar(50) NOT NULL
+
+/* ===== TABLE [customers].[Customers] ===== */
+-- 4 | [Email] nvarchar(255) NOT NULL
+
+/* ===== TABLE [customers].[Customers] ===== */
+-- 5 | [Phone] varchar(20) NULL
+
+/* ===== TABLE [customers].[Customers] ===== */
+-- 6 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [customers].[Customers] ===== */
+-- 7 | [IsActive] bit NOT NULL DEFAULT ((1))
+
+/* ===== TABLE [dbo].[sysdiagrams] ===== */
+-- 1 | [name] sysname NOT NULL
+
+/* ===== TABLE [dbo].[sysdiagrams] ===== */
+-- 2 | [principal_id] int NOT NULL
+
+/* ===== TABLE [dbo].[sysdiagrams] ===== */
+-- 3 | [diagram_id] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [dbo].[sysdiagrams] ===== */
+-- 4 | [version] int NULL
+
+/* ===== TABLE [dbo].[sysdiagrams] ===== */
+-- 5 | [definition] varbinary(MAX) NULL
+
+/* ===== TABLE [finance].[ChartOfAccounts] ===== */
+-- 1 | [AccountID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [finance].[ChartOfAccounts] ===== */
+-- 2 | [AccountCode] varchar(20) NOT NULL
+
+/* ===== TABLE [finance].[ChartOfAccounts] ===== */
+-- 3 | [AccountName] nvarchar(100) NOT NULL
+
+/* ===== TABLE [finance].[ChartOfAccounts] ===== */
+-- 4 | [AccountType] varchar(20) NOT NULL
+
+/* ===== TABLE [finance].[ChartOfAccounts] ===== */
+-- 5 | [ParentAccountID] int NULL
+
+/* ===== TABLE [finance].[ChartOfAccounts] ===== */
+-- 6 | [NormalBalance] varchar(6) NOT NULL
+
+/* ===== TABLE [finance].[ChartOfAccounts] ===== */
+-- 7 | [IsActive] bit NOT NULL DEFAULT ((1))
+
+/* ===== TABLE [finance].[ChartOfAccounts] ===== */
+-- 8 | [IsPostable] bit NOT NULL DEFAULT ((1))
+
+/* ===== TABLE [finance].[ChartOfAccounts] ===== */
+-- 9 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [finance].[ChartOfAccounts] ===== */
+-- 10 | [Description] nvarchar(250) NULL
+
+/* ===== TABLE [finance].[JournalEntries] ===== */
+-- 1 | [JournalEntryID] bigint IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [finance].[JournalEntries] ===== */
+-- 2 | [EntryNumber] varchar(30) NOT NULL
+
+/* ===== TABLE [finance].[JournalEntries] ===== */
+-- 3 | [EntryDate] date NOT NULL
+
+/* ===== TABLE [finance].[JournalEntries] ===== */
+-- 4 | [Description] nvarchar(250) NOT NULL
+
+/* ===== TABLE [finance].[JournalEntries] ===== */
+-- 5 | [ReferenceType] varchar(30) NULL
+
+/* ===== TABLE [finance].[JournalEntries] ===== */
+-- 6 | [ReferenceID] bigint NULL
+
+/* ===== TABLE [finance].[JournalEntries] ===== */
+-- 7 | [EntryStatus] varchar(15) NOT NULL DEFAULT ('DRAFT')
+
+/* ===== TABLE [finance].[JournalEntries] ===== */
+-- 8 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [finance].[JournalEntries] ===== */
+-- 9 | [PostedAt] datetime2(0) NULL
+
+/* ===== TABLE [finance].[JournalEntries] ===== */
+-- 10 | [ReversedAt] datetime2(0) NULL
+
+/* ===== TABLE [finance].[JournalEntryLines] ===== */
+-- 1 | [JournalEntryLineID] bigint IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [finance].[JournalEntryLines] ===== */
+-- 2 | [JournalEntryID] bigint NOT NULL
+
+/* ===== TABLE [finance].[JournalEntryLines] ===== */
+-- 3 | [LineNumber] smallint NOT NULL
+
+/* ===== TABLE [finance].[JournalEntryLines] ===== */
+-- 4 | [AccountID] int NOT NULL
+
+/* ===== TABLE [finance].[JournalEntryLines] ===== */
+-- 5 | [LineDescription] nvarchar(250) NULL
+
+/* ===== TABLE [finance].[JournalEntryLines] ===== */
+-- 6 | [DebitAmount] decimal(19,4) NOT NULL DEFAULT ((0))
+
+/* ===== TABLE [finance].[JournalEntryLines] ===== */
+-- 7 | [CreditAmount] decimal(19,4) NOT NULL DEFAULT ((0))
+
+/* ===== TABLE [finance].[JournalEntryLines] ===== */
+-- 8 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [finance].[Payments] ===== */
+-- 1 | [PaymentID] bigint IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [finance].[Payments] ===== */
+-- 2 | [OrderID] int NOT NULL
+
+/* ===== TABLE [finance].[Payments] ===== */
+-- 3 | [PaymentMethod] varchar(30) NOT NULL
+
+/* ===== TABLE [finance].[Payments] ===== */
+-- 4 | [PaymentStatus] varchar(20) NOT NULL DEFAULT ('Pending')
+
+/* ===== TABLE [finance].[Payments] ===== */
+-- 5 | [Amount] decimal(12,2) NOT NULL
+
+/* ===== TABLE [finance].[Payments] ===== */
+-- 6 | [TransactionReference] varchar(100) NULL
+
+/* ===== TABLE [finance].[Payments] ===== */
+-- 7 | [PaymentDate] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [finance].[Payments] ===== */
+-- 8 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [finance].[Refunds] ===== */
+-- 1 | [RefundID] bigint IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [finance].[Refunds] ===== */
+-- 2 | [PaymentID] bigint NOT NULL
+
+/* ===== TABLE [finance].[Refunds] ===== */
+-- 3 | [RefundAmount] decimal(12,2) NOT NULL
+
+/* ===== TABLE [finance].[Refunds] ===== */
+-- 4 | [RefundStatus] varchar(20) NOT NULL DEFAULT ('Pending')
+
+/* ===== TABLE [finance].[Refunds] ===== */
+-- 5 | [RefundDate] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [finance].[Refunds] ===== */
+-- 6 | [RefundReason] nvarchar(300) NULL
+
+/* ===== TABLE [finance].[Refunds] ===== */
+-- 7 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [inventory].[Stock] ===== */
+-- 1 | [StockID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [inventory].[Stock] ===== */
+-- 2 | [WarehouseID] int NOT NULL
+
+/* ===== TABLE [inventory].[Stock] ===== */
+-- 3 | [ProductID] int NOT NULL
+
+/* ===== TABLE [inventory].[Stock] ===== */
+-- 4 | [QuantityOnHand] int NOT NULL DEFAULT ((0))
+
+/* ===== TABLE [inventory].[Stock] ===== */
+-- 5 | [ReorderLevel] int NOT NULL DEFAULT ((10))
+
+/* ===== TABLE [inventory].[Stock] ===== */
+-- 6 | [LastUpdated] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [inventory].[Stock] ===== */
+-- 7 | [UnitCost] decimal(19,4) NOT NULL DEFAULT ((0))
+
+/* ===== TABLE [inventory].[StockMovements] ===== */
+-- 1 | [MovementID] bigint IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [inventory].[StockMovements] ===== */
+-- 2 | [StockID] int NOT NULL
+
+/* ===== TABLE [inventory].[StockMovements] ===== */
+-- 3 | [MovementType] varchar(20) NOT NULL
+
+/* ===== TABLE [inventory].[StockMovements] ===== */
+-- 4 | [Quantity] int NOT NULL
+
+/* ===== TABLE [inventory].[StockMovements] ===== */
+-- 5 | [ReferenceType] varchar(30) NULL
+
+/* ===== TABLE [inventory].[StockMovements] ===== */
+-- 6 | [ReferenceID] int NULL
+
+/* ===== TABLE [inventory].[StockMovements] ===== */
+-- 7 | [MovementDate] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [inventory].[StockMovements] ===== */
+-- 8 | [Notes] nvarchar(300) NULL
+
+/* ===== TABLE [inventory].[Warehouses] ===== */
+-- 1 | [WarehouseID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [inventory].[Warehouses] ===== */
+-- 2 | [WarehouseName] nvarchar(150) NOT NULL
+
+/* ===== TABLE [inventory].[Warehouses] ===== */
+-- 3 | [City] nvarchar(100) NOT NULL
+
+/* ===== TABLE [inventory].[Warehouses] ===== */
+-- 4 | [Country] nvarchar(100) NOT NULL
+
+/* ===== TABLE [inventory].[Warehouses] ===== */
+-- 5 | [IsActive] bit NOT NULL DEFAULT ((1))
+
+/* ===== TABLE [inventory].[Warehouses] ===== */
+-- 6 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [reporting].[DimCustomer] ===== */
+-- 1 | [CustomerKey] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [reporting].[DimCustomer] ===== */
+-- 2 | [CustomerID] int NOT NULL
+
+/* ===== TABLE [reporting].[DimCustomer] ===== */
+-- 3 | [CustomerName] nvarchar(120) NOT NULL
+
+/* ===== TABLE [reporting].[DimCustomer] ===== */
+-- 4 | [Email] nvarchar(255) NULL
+
+/* ===== TABLE [reporting].[DimCustomer] ===== */
+-- 5 | [City] nvarchar(100) NULL
+
+/* ===== TABLE [reporting].[DimCustomer] ===== */
+-- 6 | [Country] nvarchar(100) NULL
+
+/* ===== TABLE [reporting].[DimDate] ===== */
+-- 1 | [DateKey] int NOT NULL
+
+/* ===== TABLE [reporting].[DimDate] ===== */
+-- 2 | [FullDate] date NOT NULL
+
+/* ===== TABLE [reporting].[DimDate] ===== */
+-- 3 | [DayNumber] tinyint NOT NULL
+
+/* ===== TABLE [reporting].[DimDate] ===== */
+-- 4 | [DayName] nvarchar(15) NOT NULL
+
+/* ===== TABLE [reporting].[DimDate] ===== */
+-- 5 | [MonthNumber] tinyint NOT NULL
+
+/* ===== TABLE [reporting].[DimDate] ===== */
+-- 6 | [MonthName] nvarchar(15) NOT NULL
+
+/* ===== TABLE [reporting].[DimDate] ===== */
+-- 7 | [QuarterNumber] tinyint NOT NULL
+
+/* ===== TABLE [reporting].[DimDate] ===== */
+-- 8 | [YearNumber] smallint NOT NULL
+
+/* ===== TABLE [reporting].[DimDate] ===== */
+-- 9 | [IsWeekend] bit NOT NULL
+
+/* ===== TABLE [reporting].[DimProduct] ===== */
+-- 1 | [ProductKey] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [reporting].[DimProduct] ===== */
+-- 2 | [ProductID] int NOT NULL
+
+/* ===== TABLE [reporting].[DimProduct] ===== */
+-- 3 | [SKU] varchar(50) NOT NULL
+
+/* ===== TABLE [reporting].[DimProduct] ===== */
+-- 4 | [ProductName] nvarchar(150) NOT NULL
+
+/* ===== TABLE [reporting].[DimProduct] ===== */
+-- 5 | [CategoryName] nvarchar(100) NOT NULL
+
+/* ===== TABLE [reporting].[DimProduct] ===== */
+-- 6 | [SupplierName] nvarchar(150) NOT NULL
+
+/* ===== TABLE [reporting].[FactSales] ===== */
+-- 1 | [SalesKey] bigint IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [reporting].[FactSales] ===== */
+-- 2 | [DateKey] int NOT NULL
+
+/* ===== TABLE [reporting].[FactSales] ===== */
+-- 3 | [CustomerKey] int NOT NULL
+
+/* ===== TABLE [reporting].[FactSales] ===== */
+-- 4 | [ProductKey] int NOT NULL
+
+/* ===== TABLE [reporting].[FactSales] ===== */
+-- 5 | [OrderID] int NOT NULL
+
+/* ===== TABLE [reporting].[FactSales] ===== */
+-- 6 | [OrderItemID] int NOT NULL
+
+/* ===== TABLE [reporting].[FactSales] ===== */
+-- 7 | [Quantity] int NOT NULL
+
+/* ===== TABLE [reporting].[FactSales] ===== */
+-- 8 | [GrossAmount] decimal(14,2) NOT NULL
+
+/* ===== TABLE [reporting].[FactSales] ===== */
+-- 9 | [DiscountAmount] decimal(14,2) NOT NULL
+
+/* ===== TABLE [reporting].[FactSales] ===== */
+-- 10 | [NetAmount] decimal(14,2) NOT NULL
+
+/* ===== TABLE [sales].[OrderItems] ===== */
+-- 1 | [OrderItemID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [sales].[OrderItems] ===== */
+-- 2 | [OrderID] int NOT NULL
+
+/* ===== TABLE [sales].[OrderItems] ===== */
+-- 3 | [ProductID] int NOT NULL
+
+/* ===== TABLE [sales].[OrderItems] ===== */
+-- 4 | [Quantity] int NOT NULL
+
+/* ===== TABLE [sales].[OrderItems] ===== */
+-- 5 | [UnitPrice] decimal(12,2) NOT NULL
+
+/* ===== TABLE [sales].[OrderItems] ===== */
+-- 6 | [DiscountAmount] decimal(12,2) NOT NULL DEFAULT ((0))
+
+/* ===== TABLE [sales].[OrderItems] ===== */
+-- 7 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [sales].[Orders] ===== */
+-- 1 | [OrderID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [sales].[Orders] ===== */
+-- 2 | [OrderNumber] varchar(30) NOT NULL
+
+/* ===== TABLE [sales].[Orders] ===== */
+-- 3 | [CustomerID] int NOT NULL
+
+/* ===== TABLE [sales].[Orders] ===== */
+-- 4 | [ShippingAddressID] int NOT NULL
+
+/* ===== TABLE [sales].[Orders] ===== */
+-- 5 | [OrderDate] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [sales].[Orders] ===== */
+-- 6 | [OrderStatus] varchar(20) NOT NULL DEFAULT ('Pending')
+
+/* ===== TABLE [sales].[Orders] ===== */
+-- 7 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [sales].[ReturnItems] ===== */
+-- 1 | [ReturnItemID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [sales].[ReturnItems] ===== */
+-- 2 | [ReturnID] int NOT NULL
+
+/* ===== TABLE [sales].[ReturnItems] ===== */
+-- 3 | [OrderItemID] int NOT NULL
+
+/* ===== TABLE [sales].[ReturnItems] ===== */
+-- 4 | [Quantity] int NOT NULL
+
+/* ===== TABLE [sales].[ReturnItems] ===== */
+-- 5 | [ReturnReason] nvarchar(200) NOT NULL
+
+/* ===== TABLE [sales].[ReturnItems] ===== */
+-- 6 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [sales].[Returns] ===== */
+-- 1 | [ReturnID] int IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [sales].[Returns] ===== */
+-- 2 | [OrderID] int NOT NULL
+
+/* ===== TABLE [sales].[Returns] ===== */
+-- 3 | [ReturnDate] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [sales].[Returns] ===== */
+-- 4 | [ReturnStatus] varchar(20) NOT NULL DEFAULT ('Requested')
+
+/* ===== TABLE [sales].[Returns] ===== */
+-- 5 | [ReturnNotes] nvarchar(500) NULL
+
+/* ===== TABLE [sales].[Returns] ===== */
+-- 6 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [shipping].[DeliveryStatus] ===== */
+-- 1 | [DeliveryStatusID] bigint IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [shipping].[DeliveryStatus] ===== */
+-- 2 | [ShipmentID] bigint NOT NULL
+
+/* ===== TABLE [shipping].[DeliveryStatus] ===== */
+-- 3 | [Status] varchar(30) NOT NULL
+
+/* ===== TABLE [shipping].[DeliveryStatus] ===== */
+-- 4 | [StatusDate] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+/* ===== TABLE [shipping].[DeliveryStatus] ===== */
+-- 5 | [Location] nvarchar(200) NULL
+
+/* ===== TABLE [shipping].[DeliveryStatus] ===== */
+-- 6 | [Notes] nvarchar(500) NULL
+
+/* ===== TABLE [shipping].[Shipments] ===== */
+-- 1 | [ShipmentID] bigint IDENTITY(1,1) NOT NULL
+
+/* ===== TABLE [shipping].[Shipments] ===== */
+-- 2 | [OrderID] int NOT NULL
+
+/* ===== TABLE [shipping].[Shipments] ===== */
+-- 3 | [TrackingNumber] varchar(100) NULL
+
+/* ===== TABLE [shipping].[Shipments] ===== */
+-- 4 | [CarrierName] nvarchar(100) NULL
+
+/* ===== TABLE [shipping].[Shipments] ===== */
+-- 5 | [ShipmentStatus] varchar(20) NOT NULL DEFAULT ('Preparing')
+
+/* ===== TABLE [shipping].[Shipments] ===== */
+-- 6 | [ShippingCost] decimal(12,2) NOT NULL DEFAULT ((0))
+
+/* ===== TABLE [shipping].[Shipments] ===== */
+-- 7 | [ShippedAt] datetime2(0) NULL
+
+/* ===== TABLE [shipping].[Shipments] ===== */
+-- 8 | [EstimatedDeliveryDate] date NULL
+
+/* ===== TABLE [shipping].[Shipments] ===== */
+-- 9 | [DeliveredAt] datetime2(0) NULL
+
+/* ===== TABLE [shipping].[Shipments] ===== */
+-- 10 | [CreatedAt] datetime2(0) NOT NULL DEFAULT (sysdatetime())
+
+-- FK [catalog].[Products].FK_Products_Categories | CategoryID -> [catalog].[Categories].CategoryID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [catalog].[Products].FK_Products_Suppliers | SupplierID -> [catalog].[Suppliers].SupplierID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [customers].[Addresses].FK_Addresses_Customers | CustomerID -> [customers].[Customers].CustomerID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [finance].[ChartOfAccounts].FK_ChartOfAccounts_Parent | ParentAccountID -> [finance].[ChartOfAccounts].AccountID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [finance].[JournalEntryLines].FK_JournalEntryLines_ChartOfAccounts | AccountID -> [finance].[ChartOfAccounts].AccountID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [finance].[JournalEntryLines].FK_JournalEntryLines_JournalEntries | JournalEntryID -> [finance].[JournalEntries].JournalEntryID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [finance].[Payments].FK_Payments_Orders | OrderID -> [sales].[Orders].OrderID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [finance].[Refunds].FK_Refunds_Payments | PaymentID -> [finance].[Payments].PaymentID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [inventory].[Stock].FK_Stock_Products | ProductID -> [catalog].[Products].ProductID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [inventory].[Stock].FK_Stock_Warehouses | WarehouseID -> [inventory].[Warehouses].WarehouseID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [inventory].[StockMovements].FK_StockMovements_Stock | StockID -> [inventory].[Stock].StockID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [reporting].[FactSales].FK_FactSales_DimCustomer | CustomerKey -> [reporting].[DimCustomer].CustomerKey | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [reporting].[FactSales].FK_FactSales_DimDate | DateKey -> [reporting].[DimDate].DateKey | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [reporting].[FactSales].FK_FactSales_DimProduct | ProductKey -> [reporting].[DimProduct].ProductKey | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [sales].[OrderItems].FK_OrderItems_Orders | OrderID -> [sales].[Orders].OrderID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [sales].[OrderItems].FK_OrderItems_Products | ProductID -> [catalog].[Products].ProductID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [sales].[Orders].FK_Orders_Customers | CustomerID -> [customers].[Customers].CustomerID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [sales].[Orders].FK_Orders_ShippingAddress | CustomerID -> [customers].[Addresses].CustomerID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [sales].[Orders].FK_Orders_ShippingAddress | ShippingAddressID -> [customers].[Addresses].AddressID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [sales].[ReturnItems].FK_ReturnItems_OrderItems | OrderItemID -> [sales].[OrderItems].OrderItemID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [sales].[ReturnItems].FK_ReturnItems_Returns | ReturnID -> [sales].[Returns].ReturnID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [sales].[Returns].FK_Returns_Orders | OrderID -> [sales].[Orders].OrderID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [shipping].[DeliveryStatus].FK_DeliveryStatus_Shipments | ShipmentID -> [shipping].[Shipments].ShipmentID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- FK [shipping].[Shipments].FK_Shipments_Orders | OrderID -> [sales].[Orders].OrderID | ON UPDATE NO_ACTION | ON DELETE NO_ACTION
+-- CONSTRAINT [catalog].[Categories].[DF_Categories_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [catalog].[Categories].[PK_Categories] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [catalog].[Categories].[UQ_Categories_CategoryName] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [catalog].[Products].[CK_Products_Name] | CHECK_CONSTRAINT | (len(ltrim(rtrim([ProductName])))>(0))
+-- CONSTRAINT [catalog].[Products].[CK_Products_UnitPrice] | CHECK_CONSTRAINT | ([UnitPrice]>=(0))
+-- CONSTRAINT [catalog].[Products].[DF_Products_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [catalog].[Products].[DF_Products_IsActive] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [catalog].[Products].[PK_Products] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [catalog].[Products].[UQ_Products_SKU] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [catalog].[Suppliers].[CK_Suppliers_Name] | CHECK_CONSTRAINT | (len(ltrim(rtrim([SupplierName])))>(0))
+-- CONSTRAINT [catalog].[Suppliers].[DF_Suppliers_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [catalog].[Suppliers].[PK_Suppliers] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [customers].[Addresses].[CK_Addresses_AddressLine] | CHECK_CONSTRAINT | (len(ltrim(rtrim([AddressLine])))>(0))
+-- CONSTRAINT [customers].[Addresses].[DF_Addresses_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [customers].[Addresses].[DF_Addresses_IsDefault] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [customers].[Addresses].[PK_Addresses] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [customers].[Addresses].[UQ_Addresses_Customer_Address] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [customers].[Customers].[CK_Customers_Email_NotEmpty] | CHECK_CONSTRAINT | (len(ltrim(rtrim([Email])))>(0))
+-- CONSTRAINT [customers].[Customers].[DF_Customers_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [customers].[Customers].[DF_Customers_IsActive] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [customers].[Customers].[PK_Customers] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [customers].[Customers].[UQ_Customers_Email] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [dbo].[sysdiagrams].[PK__sysdiagr__C2B05B61C906E7AD] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [dbo].[sysdiagrams].[UK_principal_name] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [finance].[ChartOfAccounts].[CK_ChartOfAccounts_AccountCode] | CHECK_CONSTRAINT | (len(ltrim(rtrim([AccountCode])))>(0))
+-- CONSTRAINT [finance].[ChartOfAccounts].[CK_ChartOfAccounts_AccountName] | CHECK_CONSTRAINT | (len(ltrim(rtrim([AccountName])))>(0))
+-- CONSTRAINT [finance].[ChartOfAccounts].[CK_ChartOfAccounts_AccountType] | CHECK_CONSTRAINT | ([AccountType]='EXPENSE' OR [AccountType]='REVENUE' OR [AccountType]='EQUITY' OR [AccountType]='LIABILITY' OR [AccountType]='ASSET')
+-- CONSTRAINT [finance].[ChartOfAccounts].[CK_ChartOfAccounts_NormalBalance] | CHECK_CONSTRAINT | (([AccountType]='EXPENSE' OR [AccountType]='ASSET') AND [NormalBalance]='DEBIT' OR ([AccountType]='REVENUE' OR [AccountType]='EQUITY' OR [AccountType]='LIABIL
+-- CONSTRAINT [finance].[ChartOfAccounts].[CK_ChartOfAccounts_NoSelfParent] | CHECK_CONSTRAINT | ([ParentAccountID] IS NULL OR [ParentAccountID]<>[AccountID])
+-- CONSTRAINT [finance].[ChartOfAccounts].[DF_ChartOfAccounts_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[ChartOfAccounts].[DF_ChartOfAccounts_IsActive] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[ChartOfAccounts].[DF_ChartOfAccounts_IsPostable] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[ChartOfAccounts].[PK_ChartOfAccounts] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [finance].[ChartOfAccounts].[UQ_ChartOfAccounts_AccountCode] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [finance].[JournalEntries].[CK_JournalEntries_Description] | CHECK_CONSTRAINT | (len(ltrim(rtrim([Description])))>(0))
+-- CONSTRAINT [finance].[JournalEntries].[CK_JournalEntries_EntryStatus] | CHECK_CONSTRAINT | ([EntryStatus]='REVERSED' OR [EntryStatus]='POSTED' OR [EntryStatus]='DRAFT')
+-- CONSTRAINT [finance].[JournalEntries].[CK_JournalEntries_ReferencePair] | CHECK_CONSTRAINT | ([ReferenceType] IS NULL AND [ReferenceID] IS NULL OR [ReferenceType] IS NOT NULL AND [ReferenceID] IS NOT NULL)
+-- CONSTRAINT [finance].[JournalEntries].[CK_JournalEntries_StatusDates] | CHECK_CONSTRAINT | ([EntryStatus]='DRAFT' AND [PostedAt] IS NULL AND [ReversedAt] IS NULL OR [EntryStatus]='POSTED' AND [PostedAt] IS NOT NULL AND [ReversedAt] IS NULL OR [EntryStat
+-- CONSTRAINT [finance].[JournalEntries].[DF_JournalEntries_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[JournalEntries].[DF_JournalEntries_EntryStatus] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[JournalEntries].[PK_JournalEntries] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [finance].[JournalEntries].[UQ_JournalEntries_EntryNumber] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [finance].[JournalEntryLines].[CK_JournalEntryLines_Amounts] | CHECK_CONSTRAINT | ([DebitAmount]>=(0) AND [CreditAmount]>=(0) AND ([DebitAmount]>(0) AND [CreditAmount]=(0) OR [CreditAmount]>(0) AND [DebitAmount]=(0)))
+-- CONSTRAINT [finance].[JournalEntryLines].[CK_JournalEntryLines_LineNumber] | CHECK_CONSTRAINT | ([LineNumber]>(0))
+-- CONSTRAINT [finance].[JournalEntryLines].[DF_JournalEntryLines_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[JournalEntryLines].[DF_JournalEntryLines_CreditAmount] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[JournalEntryLines].[DF_JournalEntryLines_DebitAmount] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[JournalEntryLines].[PK_JournalEntryLines] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [finance].[JournalEntryLines].[UQ_JournalEntryLines_Entry_LineNumber] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [finance].[Payments].[CK_Payments_Amount] | CHECK_CONSTRAINT | ([Amount]>(0))
+-- CONSTRAINT [finance].[Payments].[CK_Payments_Method] | CHECK_CONSTRAINT | ([PaymentMethod]='BankTransfer' OR [PaymentMethod]='Wallet' OR [PaymentMethod]='Cash' OR [PaymentMethod]='DebitCard' OR [PaymentMethod]='CreditCard')
+-- CONSTRAINT [finance].[Payments].[CK_Payments_Status] | CHECK_CONSTRAINT | ([PaymentStatus]='Cancelled' OR [PaymentStatus]='Failed' OR [PaymentStatus]='Successful' OR [PaymentStatus]='Pending')
+-- CONSTRAINT [finance].[Payments].[DF_Payments_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[Payments].[DF_Payments_Date] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[Payments].[DF_Payments_Status] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[Payments].[PK_Payments] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [finance].[Refunds].[CK_Refunds_Amount] | CHECK_CONSTRAINT | ([RefundAmount]>(0))
+-- CONSTRAINT [finance].[Refunds].[CK_Refunds_Status] | CHECK_CONSTRAINT | ([RefundStatus]='Completed' OR [RefundStatus]='Rejected' OR [RefundStatus]='Approved' OR [RefundStatus]='Pending')
+-- CONSTRAINT [finance].[Refunds].[DF_Refunds_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[Refunds].[DF_Refunds_Date] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[Refunds].[DF_Refunds_Status] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [finance].[Refunds].[PK_Refunds] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [inventory].[Stock].[CK_Stock_Quantity] | CHECK_CONSTRAINT | ([QuantityOnHand]>=(0))
+-- CONSTRAINT [inventory].[Stock].[CK_Stock_ReorderLevel] | CHECK_CONSTRAINT | ([ReorderLevel]>=(0))
+-- CONSTRAINT [inventory].[Stock].[DF_Stock_LastUpdated] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [inventory].[Stock].[DF_Stock_Quantity] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [inventory].[Stock].[DF_Stock_ReorderLevel] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [inventory].[Stock].[DF_Stock_UnitCost] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [inventory].[Stock].[PK_Stock] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [inventory].[Stock].[UQ_Stock_Warehouse_Product] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [inventory].[StockMovements].[CK_StockMovements_Quantity] | CHECK_CONSTRAINT | ([Quantity]>(0))
+-- CONSTRAINT [inventory].[StockMovements].[CK_StockMovements_Type] | CHECK_CONSTRAINT | ([MovementType]='ADJUSTMENT' OR [MovementType]='OUT' OR [MovementType]='IN')
+-- CONSTRAINT [inventory].[StockMovements].[DF_StockMovements_Date] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [inventory].[StockMovements].[PK_StockMovements] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [inventory].[Warehouses].[DF_Warehouses_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [inventory].[Warehouses].[DF_Warehouses_IsActive] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [inventory].[Warehouses].[PK_Warehouses] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [inventory].[Warehouses].[UQ_Warehouses_Name] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [reporting].[DimCustomer].[PK_DimCustomer] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [reporting].[DimCustomer].[UQ_DimCustomer_SourceID] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [reporting].[DimDate].[CK_DimDate_DateKey] | CHECK_CONSTRAINT | ([DateKey]>=(19000101) AND [DateKey]<=(99991231))
+-- CONSTRAINT [reporting].[DimDate].[PK_DimDate] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [reporting].[DimDate].[UQ_DimDate_FullDate] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [reporting].[DimProduct].[PK_DimProduct] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [reporting].[DimProduct].[UQ_DimProduct_SourceID] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [reporting].[FactSales].[CK_FactSales_Amounts] | CHECK_CONSTRAINT | ([GrossAmount]>=(0) AND [DiscountAmount]>=(0) AND [DiscountAmount]<=[GrossAmount] AND [NetAmount]=([GrossAmount]-[DiscountAmount]))
+-- CONSTRAINT [reporting].[FactSales].[CK_FactSales_Quantity] | CHECK_CONSTRAINT | ([Quantity]>(0))
+-- CONSTRAINT [reporting].[FactSales].[PK_FactSales] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [reporting].[FactSales].[UQ_FactSales_OrderItem] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [sales].[OrderItems].[CK_OrderItems_Discount] | CHECK_CONSTRAINT | ([DiscountAmount]>=(0) AND [DiscountAmount]<=[Quantity]*[UnitPrice])
+-- CONSTRAINT [sales].[OrderItems].[CK_OrderItems_Quantity] | CHECK_CONSTRAINT | ([Quantity]>(0))
+-- CONSTRAINT [sales].[OrderItems].[CK_OrderItems_UnitPrice] | CHECK_CONSTRAINT | ([UnitPrice]>=(0))
+-- CONSTRAINT [sales].[OrderItems].[DF_OrderItems_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [sales].[OrderItems].[DF_OrderItems_Discount] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [sales].[OrderItems].[PK_OrderItems] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [sales].[Orders].[CK_Orders_Status] | CHECK_CONSTRAINT | ([OrderStatus]='Cancelled' OR [OrderStatus]='Delivered' OR [OrderStatus]='Shipped' OR [OrderStatus]='Processing' OR [OrderStatus]='Confirmed' OR [OrderStatus]='Pending')
+-- CONSTRAINT [sales].[Orders].[DF_Orders_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [sales].[Orders].[DF_Orders_OrderDate] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [sales].[Orders].[DF_Orders_OrderStatus] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [sales].[Orders].[PK_Orders] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [sales].[Orders].[UQ_Orders_OrderNumber] | UNIQUE_CONSTRAINT | 
+-- CONSTRAINT [sales].[ReturnItems].[CK_ReturnItems_Quantity] | CHECK_CONSTRAINT | ([Quantity]>(0))
+-- CONSTRAINT [sales].[ReturnItems].[DF_ReturnItems_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [sales].[ReturnItems].[PK_ReturnItems] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [sales].[Returns].[CK_Returns_Status] | CHECK_CONSTRAINT | ([ReturnStatus]='Completed' OR [ReturnStatus]='Received' OR [ReturnStatus]='Rejected' OR [ReturnStatus]='Approved' OR [ReturnStatus]='Requested')
+-- CONSTRAINT [sales].[Returns].[DF_Returns_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [sales].[Returns].[DF_Returns_ReturnDate] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [sales].[Returns].[DF_Returns_Status] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [sales].[Returns].[PK_Returns] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [shipping].[DeliveryStatus].[CK_DeliveryStatus_Status] | CHECK_CONSTRAINT | ([Status]='Returned' OR [Status]='Failed' OR [Status]='Delivered' OR [Status]='OutForDelivery' OR [Status]='InTransit' OR [Status]='Shipped' OR [Status]='Preparing')
+-- CONSTRAINT [shipping].[DeliveryStatus].[DF_DeliveryStatus_Date] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [shipping].[DeliveryStatus].[PK_DeliveryStatus] | PRIMARY_KEY_CONSTRAINT | 
+-- CONSTRAINT [shipping].[Shipments].[CK_Shipments_Cost] | CHECK_CONSTRAINT | ([ShippingCost]>=(0))
+-- CONSTRAINT [shipping].[Shipments].[CK_Shipments_DeliveryDates] | CHECK_CONSTRAINT | ([DeliveredAt] IS NULL OR [ShippedAt] IS NULL OR [DeliveredAt]>=[ShippedAt])
+-- CONSTRAINT [shipping].[Shipments].[CK_Shipments_Status] | CHECK_CONSTRAINT | ([ShipmentStatus]='Returned' OR [ShipmentStatus]='Failed' OR [ShipmentStatus]='Delivered' OR [ShipmentStatus]='OutForDelivery' OR [ShipmentStatus]='InTransit' OR [ShipmentStatu
+-- CONSTRAINT [shipping].[Shipments].[DF_Shipments_Cost] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [shipping].[Shipments].[DF_Shipments_CreatedAt] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [shipping].[Shipments].[DF_Shipments_Status] | DEFAULT_CONSTRAINT | 
+-- CONSTRAINT [shipping].[Shipments].[PK_Shipments] | PRIMARY_KEY_CONSTRAINT | 

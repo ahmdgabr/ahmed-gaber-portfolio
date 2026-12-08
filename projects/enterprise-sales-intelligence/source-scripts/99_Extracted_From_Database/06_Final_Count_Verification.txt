@@ -1,0 +1,10 @@
+24
+catalog | 3
+customers | 2
+dbo | 1
+finance | 5
+inventory | 3
+reporting | 4
+sales | 4
+shipping | 2
+20

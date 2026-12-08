@@ -2,7 +2,7 @@
 
 ## Isolation and safety
 
-- Source database: `EnterpriseSalesDB` on `.\SQLEXPRESS`.
+- Source database: `EnterpriseSalesDB` on `local SQL Server Express instance`.
 - Test database: `EnterpriseSalesDB_TEST_TEMP`, restored from a COPY_ONLY backup.
 - All five fixes below were applied only to the disposable test database.
 - The original database was not altered.

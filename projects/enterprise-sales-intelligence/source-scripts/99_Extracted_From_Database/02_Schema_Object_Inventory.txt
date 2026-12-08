@@ -1,0 +1,59 @@
+MODULE | finance | usp_PostJournalEntry | SQL_STORED_PROCEDURE
+MODULE | finance | usp_PostPayment | SQL_STORED_PROCEDURE
+MODULE | finance | usp_PostRefund | SQL_STORED_PROCEDURE
+MODULE | finance | usp_PostSalesCOGS | SQL_STORED_PROCEDURE
+MODULE | finance | usp_PostSalesOrder | SQL_STORED_PROCEDURE
+MODULE | finance | trg_Protect_JournalEntries | SQL_TRIGGER
+MODULE | finance | trg_Protect_Posted_JournalEntryLines | SQL_TRIGGER
+MODULE | finance | vw_BalanceSheet | VIEW
+MODULE | finance | vw_CashFlow | VIEW
+MODULE | finance | vw_GeneralLedger | VIEW
+MODULE | finance | vw_IncomeStatement | VIEW
+MODULE | finance | vw_TrialBalance | VIEW
+MODULE | inventory | usp_ProcessSalesStock | SQL_STORED_PROCEDURE
+MODULE | reporting | vw_CustomerPerformance | VIEW
+MODULE | reporting | vw_InventoryStatus | VIEW
+MODULE | reporting | vw_MonthlySalesPerformance | VIEW
+MODULE | reporting | vw_OrderProfitability | VIEW
+MODULE | reporting | vw_PaymentSummary | VIEW
+MODULE | reporting | vw_ProductPerformance | VIEW
+MODULE | reporting | vw_SalesDetails | VIEW
+SCHEMA | catalog |  | 
+SCHEMA | customers |  | 
+SCHEMA | db_accessadmin |  | 
+SCHEMA | db_backupoperator |  | 
+SCHEMA | db_datareader |  | 
+SCHEMA | db_datawriter |  | 
+SCHEMA | db_ddladmin |  | 
+SCHEMA | db_denydatareader |  | 
+SCHEMA | db_denydatawriter |  | 
+SCHEMA | db_owner |  | 
+SCHEMA | db_securityadmin |  | 
+SCHEMA | finance |  | 
+SCHEMA | inventory |  | 
+SCHEMA | reporting |  | 
+SCHEMA | sales |  | 
+SCHEMA | shipping |  | 
+TABLE | catalog | Categories | USER_TABLE
+TABLE | catalog | Products | USER_TABLE
+TABLE | catalog | Suppliers | USER_TABLE
+TABLE | customers | Addresses | USER_TABLE
+TABLE | customers | Customers | USER_TABLE
+TABLE | finance | ChartOfAccounts | USER_TABLE
+TABLE | finance | JournalEntries | USER_TABLE
+TABLE | finance | JournalEntryLines | USER_TABLE
+TABLE | finance | Payments | USER_TABLE
+TABLE | finance | Refunds | USER_TABLE
+TABLE | inventory | Stock | USER_TABLE
+TABLE | inventory | StockMovements | USER_TABLE
+TABLE | inventory | Warehouses | USER_TABLE
+TABLE | reporting | DimCustomer | USER_TABLE
+TABLE | reporting | DimDate | USER_TABLE
+TABLE | reporting | DimProduct | USER_TABLE
+TABLE | reporting | FactSales | USER_TABLE
+TABLE | sales | OrderItems | USER_TABLE
+TABLE | sales | Orders | USER_TABLE
+TABLE | sales | ReturnItems | USER_TABLE
+TABLE | sales | Returns | USER_TABLE
+TABLE | shipping | DeliveryStatus | USER_TABLE
+TABLE | shipping | Shipments | USER_TABLE
