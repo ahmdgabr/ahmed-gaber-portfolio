@@ -128,3 +128,24 @@ A DAX query grouped `[Total Revenue]` by `reporting vw_SalesDetails[ProductName]
 - Finance Analysis: clearly label cash movement as cash/bank movements, not a formally classified cash-flow statement; show a visible incomplete-balance-sheet warning because liability/equity balances are absent.
 - Inventory & Operation: retain the verified inventory value 9,379,672.25 and low-stock product count 11, but make chart grain explicit (product vs product-warehouse) and avoid interpreting the one-day movement dataset as a historical trend.
 - Final page screenshots remain on hold until all these corrections and slicer interactions are checked in Power BI Desktop.
+
+
+## Portfolio release amendment — 8 December 2026
+
+This amendment supersedes earlier release-gate statements above where they conflict with the completed work recorded here.
+
+- The user confirmed saving the current Power BI report after the latest semantic-model refresh. The saved `06_PowerBI/powerbi.pbix` was verified at 4,010,413 bytes with SHA-256 `811D84EF354E25B971633973D17C0555782B6100C407879FFB7767BD4575AF58`.
+- The product chart was corrected from unsupported product-level profit to `Total Revenue`, titled `Sales by Product`.
+- The missing-COGS assumption is documented as a methodology limitation rather than added as a dashboard text box.
+- The Overview cash KPI label was changed to `Net Cash Movement`; the Finance movement visual was labelled `Cash & Bank Movements`.
+- Four refreshed report screenshots were captured by the user and placed beside the PBIX in `06_PowerBI`: overview, sales & profit, finance, and inventory.
+- The four screenshot images and a case-study page were published in the public portfolio. The homepage lists Enterprise Sales Intelligence as project 01, ahead of the prior case studies.
+- Public repository documentation now includes the approved sales/COGS reporting policy, deployed-fix evidence, synthetic-data disclosure, and known accounting/data limitations.
+
+### Remaining deliverable boundaries
+
+- The PBIX and database backup files remain local and are intentionally excluded from the public repository. The public case study uses screenshots and selected, documented SQL material.
+- The public SQL file is reference material, not a turnkey database installer. Historical scripts and reconstructed DDL must not be treated as a single ordered deployment package.
+- The missing-COGS assumption, incomplete balance sheet, sales-to-GL revenue variance, missing shipment/delivery/return events, and limited historical inventory movement remain open business/data issues; they must not be presented as resolved.
+- The Power BI model relationship image is retained locally; it has not been included in the public case-study folder in this release.
+- No claim is made that the live report PBIX is downloadable from the public site.
