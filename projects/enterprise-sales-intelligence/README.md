@@ -1,4 +1,4 @@
-# Enterprise Sales Intelligence & Financial Analytics
+﻿# Enterprise Sales Intelligence & Financial Analytics
 
 **SQL Server + Power BI | End-to-end portfolio case study**
 
@@ -68,3 +68,8 @@ The Power BI model relationship screenshot is included under assets/. It describ
 
 ## Safe use and publication boundary
 The PBIX contains synthetic demonstration data. Public materials exclude SQL Server backups, old PBIX backups, credentials, passwords, connection strings, local server/device names, private working files and seed scripts containing generated customer contact-like data. SQL scripts are provided for review and learning; confirm dependencies, back up the target database, and test in a disposable environment before execution.
+
+## SQL analysis and visual evidence
+The case-study page now surfaces three authentic SQL patterns from the validated project definitions: weighted-average COGS, a ledger running-balance window, and an UPDLOCK/HOLDLOCK parent-order guard for concurrent payments. It also displays the physical SSMS ERD and a curated set of original database, accounting, and SQL validation screenshots under `assets/sql-evidence/`. The complete SQL source remains organized in `source-scripts/`; start with `source-scripts/README.md` and `source-scripts/06_Analytics_Queries/01_Core_Analytics_Queries.sql`.
+
+The SQL reporting `DimDate` and `FactSales` tables are empty in the validated snapshot. A separate scheduled ETL pipeline, execution-plan tuning study, and role/grant security matrix are not implemented and are not claimed as deliverables.
