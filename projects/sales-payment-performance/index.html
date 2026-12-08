@@ -1,14 +1,32 @@
 ﻿<!doctype html>
 <html lang="en"><head>
 <meta http-equiv="refresh" content="0; url=../sales-payment-customer-analysis/">
-<link rel="canonical" href="../sales-payment-customer-analysis/">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sales &amp; Payment Performance Analysis | Ahmed Gaber</title>
 <meta name="description" content="A two-page Power BI report with corrected all-status dashboard screenshots, sales and profit KPIs, product and channel analysis, customer ranking and payment mix.">
 <style>
 :root{--bg:#edf2ed;--paper:#fff;--ink:#203b2c;--muted:#64766a;--green:#176b3a;--line:#d8e4d9;--pale:#eff6ef}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.72 "Segoe UI",Arial,sans-serif}.wrap{max-width:1120px;margin:auto;padding:30px 22px 65px}.top{display:flex;justify-content:space-between;margin-bottom:22px}.brand{font-weight:800;color:var(--green)}a{color:inherit}.back{color:var(--muted);text-decoration:none;font-size:13px}.hero{background:linear-gradient(125deg,#176b3a,#4b9c70);color:#fff;border-radius:18px;padding:42px}.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#d7f0dc;font-weight:700}h1{font-size:clamp(30px,5vw,47px);line-height:1.12;margin:12px 0}.hero p{max-width:850px;color:#eff8ef}.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{font-size:11px;padding:5px 11px;border:1px solid #b3d8bd;border-radius:30px}section{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:27px;margin-top:18px}h2{margin:0 0 12px;color:var(--green);font-size:22px}h3{font-size:16px;margin:18px 0 6px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat{background:var(--pale);border-radius:11px;padding:15px}.stat strong{display:block;font-size:24px;color:var(--green)}.stat span,.note{font-size:11px;color:var(--muted)}.note{line-height:1.6}.callout{padding:14px 16px;background:var(--pale);border-left:4px solid #4b9c70;border-radius:0 9px 9px 0;margin:15px 0}.warning{background:#fff7e8;border-left-color:#d39a34}.preview{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0}ul{padding-left:21px}li{margin:7px 0}.download{display:inline-block;background:#176b3a;color:white;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:700}.foot{text-align:center;color:var(--muted);font-size:11px;padding:24px}@media(max-width:760px){.wrap{padding:18px 13px 45px}.hero{padding:27px 21px}.stats{grid-template-columns:repeat(2,1fr)}section{padding:19px}}
-</style></head><body><main class="wrap">
+
+/* Accessibility: clear text and comfortable 44px interactive targets */
+.note,.foot,.top a,.back{color:#59665e}
+.top a,.back,.downloads a,.download a,.project-links a,.foot a{min-height:44px;display:inline-flex;align-items:center;padding:8px 10px}
+@media(prefers-color-scheme:dark){.note{color:#c7d2c8}}
+</style>
+<!-- SEO_METADATA_START -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahmed Gaber | Data Analytics Portfolio">
+<meta property="og:title" content="Sales &amp; Payment Performance Analysis | Ahmed Gaber">
+<meta property="og:description" content="A two-page Power BI report with corrected all-status dashboard screenshots, sales and profit KPIs, product and channel analysis, customer ranking and payment mix.">
+<meta property="og:url" content="https://ahmdgabr.github.io/ahmed-gaber-portfolio/projects/sales-payment-performance/">
+<meta property="og:image" content="https://ahmdgabr.github.io/ahmed-gaber-portfolio/assets/og-portfolio.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sales &amp; Payment Performance Analysis | Ahmed Gaber">
+<meta name="twitter:description" content="A two-page Power BI report with corrected all-status dashboard screenshots, sales and profit KPIs, product and channel analysis, customer ranking and payment mix.">
+<meta name="twitter:image" content="https://ahmdgabr.github.io/ahmed-gaber-portfolio/assets/og-portfolio.png">
+<link rel="canonical" href="https://ahmdgabr.github.io/ahmed-gaber-portfolio/projects/sales-payment-performance/">
+<!-- SEO_METADATA_END -->
+</head><body><main class="wrap">
 <div class="top"><span class="brand">AG.</span><a class="back" href="../../">← Back to portfolio</a></div>
 <header class="hero"><div class="eyebrow">Power BI Case Study · 02</div><h1>Sales Performance, Customer Behaviour &amp; Payment Analysis</h1><p>From a messy transactional workbook to a two-page Power BI report: this project explores how sales value is distributed across products, categories, channels and payment methods—and why order status and data quality matter before interpreting any KPI.</p><div class="meta"><span class="pill">Microsoft Power BI</span><span class="pill">Data Quality</span><span class="pill">Sales Analytics</span><span class="pill">Customer Analysis</span><span class="pill">KPI Reporting</span></div></header>
 <section><h2>The business question</h2><p>A sales dashboard should do more than display attractive charts. A manager needs to know what is driving sales, which products and channels contribute most, how customers and payment methods are distributed, and whether the headline figures represent delivered business—or a mixture of delivered, pending, returned and cancelled orders.</p><p>This report was designed around those questions, with filters for sales representative, city, governorate and order status so the user can move from an overall view to a focused operational segment.</p></section>
