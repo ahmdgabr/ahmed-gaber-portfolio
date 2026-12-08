@@ -27,7 +27,8 @@ filterButtons.forEach(button=>button.addEventListener("click",()=>{
     item.setAttribute("aria-pressed",String(active));
   });
   projectCards.forEach(card=>{
-    const visible=filter==="all"||card.dataset.tools.split(" ").includes(filter);
+    const tools=card.dataset.tools.split(/[\s,]+/).map(tool=>tool.trim().toLowerCase()).filter(Boolean);
+    const visible=filter==="all"||tools.includes(filter.toLowerCase());
     card.classList.toggle("is-hidden",!visible);
   });
 }));
