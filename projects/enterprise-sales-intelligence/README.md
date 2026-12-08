@@ -7,6 +7,7 @@ This project demonstrates relational database design, transactional SQL workflow
 ## Quick access
 - [Open the live case study](https://ahmdgabr.github.io/ahmed-gaber-portfolio/projects/enterprise-sales-intelligence/)
 - [Download the Power BI report](powerbi.pbix)
+- [Download the complete public project package (ZIP)](EnterpriseSalesDB_Public_Release.zip)
 - [Download the technical project report (PDF)](documentation/EnterpriseSalesDB_Technical_Project_Report.pdf)
 - [Browse all published SQL source files](https://github.com/ahmdgabr/ahmed-gaber-portfolio/tree/main/projects/enterprise-sales-intelligence/source-scripts)
 - [Browse technical documentation](https://github.com/ahmdgabr/ahmed-gaber-portfolio/tree/main/projects/enterprise-sales-intelligence/documentation)

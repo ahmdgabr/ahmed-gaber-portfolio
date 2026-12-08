@@ -1,6 +1,7 @@
 # Release Manifest — 8 December 2026
 
 ## Public deliverables
+- Complete public release archive: EnterpriseSalesDB_Public_Release.zip (PBIX, 61 SQL files, screenshots, documentation and test evidence).
 - Case study page: index.html
 - Consolidated four-page technical report PDF: documentation/EnterpriseSalesDB_Technical_Project_Report.pdf
 - Power BI report: powerbi.pbix

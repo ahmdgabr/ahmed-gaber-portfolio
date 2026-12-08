@@ -20,7 +20,7 @@ An end-to-end SQL Server and Power BI case study covering relational database de
 - Published SQL source archive, technical documentation, test evidence, four dashboard screenshots and semantic-model relationship image.
 
 **Open the [Enterprise Sales case study](projects/enterprise-sales-intelligence/).**  
-**[Download the Power BI report](projects/enterprise-sales-intelligence/powerbi.pbix)** · **[Download the technical PDF](projects/enterprise-sales-intelligence/documentation/EnterpriseSalesDB_Technical_Project_Report.pdf)** · **[Browse SQL source files](projects/enterprise-sales-intelligence/source-scripts/)** · **[Read technical documentation](projects/enterprise-sales-intelligence/documentation/)**
+**[Download the Power BI report](projects/enterprise-sales-intelligence/powerbi.pbix)** · **[Download complete project ZIP](projects/enterprise-sales-intelligence/EnterpriseSalesDB_Public_Release.zip)** · **[Download the technical PDF](projects/enterprise-sales-intelligence/documentation/EnterpriseSalesDB_Technical_Project_Report.pdf)** · **[Browse SQL source files](projects/enterprise-sales-intelligence/source-scripts/)** · **[Read technical documentation](projects/enterprise-sales-intelligence/documentation/)**
 
 Validated snapshot: 475 eligible non-cancelled orders; operational net sales 28,732,065.00; posted COGS 12,603,750.25; gross profit 16,128,314.75 under the documented missing-COGS-is-zero assumption.
 
