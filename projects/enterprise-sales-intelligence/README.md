@@ -13,6 +13,7 @@ This project demonstrates relational database design, transactional SQL workflow
 - [Browse technical documentation](https://github.com/ahmdgabr/ahmed-gaber-portfolio/tree/main/projects/enterprise-sales-intelligence/documentation)
 - [View four dashboard screenshots](#power-bi-report)
 - [View the Power BI semantic model image](assets/powerbi-model-relationships.png)
+- [Open the physical SQL Server ERD](documentation/physical-database-erd.md)
 
 ## Project scope
 - Seven SQL Server schemas: customers, catalog, sales, inventory, finance, shipping and reporting.

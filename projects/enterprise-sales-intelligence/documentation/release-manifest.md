@@ -7,6 +7,7 @@
 - Power BI report: powerbi.pbix
 - Dashboard screenshots: overview.png, sales-profitability.png, finance-analysis.png, inventory-operations.png
 - Model evidence: assets/powerbi-model-relationships.png
+- Physical SQL Server ERD: documentation/physical-database-erd.md (23 project tables, 22 FK relationships).
 - SQL source archive: source-scripts/ (61 SQL files)
 - Updated one-page CV: repository assets/Ahmed-Gaber-CV.pdf
 - Technical documentation: documentation/

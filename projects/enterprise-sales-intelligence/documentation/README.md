@@ -3,6 +3,7 @@
 The documents below describe the current release, database design, analytics model, validation evidence and improvement opportunities. Historical audit reports are retained for traceability; the current production deployment report and release manifest are the source of truth for final status.
 
 ## Core project documentation
+- [Physical SQL Server ERD](physical-database-erd.md) — reconstructed from the extracted live foreign-key metadata (23 tables, 22 relationships).
 - [Technical Project Report (PDF)](EnterpriseSalesDB_Technical_Project_Report.pdf) — consolidated project and validation summary.
 - [Project Overview](project-overview.md) — objective, architecture, validated KPI snapshot, scope and limitations.
 - [Business Rules](business-rules.md) — business logic, enforcement objects and evidence status.
