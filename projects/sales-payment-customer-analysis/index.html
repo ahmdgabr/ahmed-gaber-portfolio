@@ -1,42 +1,14 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sales &amp; Payment Performance Analysis | Ahmed Gaber</title>
-<meta name="description" content="A two-page Power BI dashboard exploring sales, profitability, product performance, customer ranking and payment methods, with interactive business filters.">
-<style>
-:root{--bg:#eae9e2;--paper:#f7f6ef;--ink:#303b34;--muted:#727a70;--green:#245b3a;--line:#d6d9cf;--pale:#e8eee5}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 "DM Sans","Segoe UI",Arial,sans-serif}.wrap{max-width:1120px;margin:auto;padding:28px 20px 60px}.top{display:flex;justify-content:space-between;margin-bottom:20px}.top a{color:var(--green)}.hero{background:linear-gradient(125deg,#286b48,#55a276);color:#fff;border-radius:18px;padding:40px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#d9f0df;font-weight:700}h1{font-size:clamp(30px,5vw,48px);line-height:1.12;margin:12px 0}.hero p{max-width:850px;color:#edf7ef}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tags span{border:1px solid #b8dfc4;border-radius:30px;padding:5px 11px;font-size:12px}section{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:26px;margin-top:18px}h2{color:var(--green);margin:0 0 12px}h3{margin:18px 0 8px}.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.stat{background:var(--pale);padding:15px;border-radius:10px}.stat strong{display:block;font-size:25px;color:var(--green)}.stat small,.note{color:var(--muted)}.callout{background:#edf3eb;border-left:4px solid #659875;padding:14px 16px;margin:15px 0}.preview{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:10px;margin:14px 0 22px}.downloads{display:flex;gap:10px;flex-wrap:wrap}.downloads a{background:var(--green);color:white;padding:11px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:700}li{margin:7px 0}.foot{text-align:center;color:var(--muted);padding:24px;font-size:12px}@media(max-width:760px){.wrap{padding:16px 12px 42px}.hero{padding:26px 20px}section{padding:19px}.stats{grid-template-columns:repeat(2,1fr)}}
-
-/* Accessibility: clear text and comfortable 44px interactive targets */
-.note,.foot,.top a,.back{color:#59665e}
-.top a,.back,.downloads a,.download a,.project-links a,.foot a{min-height:44px;display:inline-flex;align-items:center;padding:8px 10px}
-@media(prefers-color-scheme:dark){.note{color:#c7d2c8}}
-</style>
-<!-- SEO_METADATA_START -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Ahmed Gaber | Data Analytics Portfolio">
-<meta property="og:title" content="Sales &amp; Payment Performance Analysis | Ahmed Gaber">
-<meta property="og:description" content="A two-page Power BI dashboard exploring sales, profitability, product performance, customer ranking and payment methods, with interactive business filters.">
-<meta property="og:url" content="https://ahmdgabr.github.io/ahmed-gaber-portfolio/projects/sales-payment-customer-analysis/">
-<meta property="og:image" content="https://ahmdgabr.github.io/ahmed-gaber-portfolio/projects/sales-payment-customer-analysis/dashboard-page-1.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sales &amp; Payment Performance Analysis | Ahmed Gaber">
-<meta name="twitter:description" content="A two-page Power BI dashboard exploring sales, profitability, product performance, customer ranking and payment methods, with interactive business filters.">
-<meta name="twitter:image" content="https://ahmdgabr.github.io/ahmed-gaber-portfolio/projects/sales-payment-customer-analysis/dashboard-page-1.png">
-<link rel="canonical" href="https://ahmdgabr.github.io/ahmed-gaber-portfolio/projects/sales-payment-customer-analysis/">
-<!-- SEO_METADATA_END -->
+<meta name="robots" content="noindex,follow">
+<meta http-equiv="refresh" content="0; url=../advanced-sales-analysis/">
+<link rel="canonical" href="https://ahmdgabr.github.io/ahmed-gaber-portfolio/projects/advanced-sales-analysis/">
+<title>Sales Analytics Case Study | Ahmed Gaber</title>
 </head>
-<body><main class="wrap">
-<div class="top"><a href="../../">AG. · Portfolio</a><a href="../../#projects">← Back to projects</a></div>
-<header class="hero"><div class="eyebrow">CASE STUDY · 03 / POWER BI</div><h1>Sales &amp; Payment Performance Analysis</h1><p>A two-page interactive Power BI report built to explore sales performance, profitability, product contribution, customer concentration and payment behaviour. The report combines headline KPIs with monthly trends and business filters to support focused analysis.</p><div class="tags"><span>Power BI</span><span>Sales Analytics</span><span>Customer Analysis</span><span>Payment Analysis</span><span>KPI Reporting</span></div></header>
-<section><h2>Project at a glance</h2><p>The supplied Excel workbook contains four related sheets: Sales, Customers, Products and Sales Reps. The Sales sheet contains 6,080 transaction rows and 25 columns. The report uses this structure to present sales and payment performance across two dashboard pages.</p><div class="stats"><div class="stat"><strong>49M</strong><small>Total Sales · displayed</small></div><div class="stat"><strong>12M</strong><small>Net Profit · displayed</small></div><div class="stat"><strong>12K</strong><small>Quantity · displayed</small></div><div class="stat"><strong>4M</strong><small>Refund Amount · displayed</small></div><div class="stat"><strong>6K</strong><small>Orders · displayed</small></div></div><p class="note">Figures above are rounded exactly as displayed in the report. The source workbook does not specify a reporting currency, so no currency symbol is assumed. These are dashboard outputs, not independently recalculated audited financial statements.</p></section>
-<section><h2>Page 1 · Sales &amp; profitability overview</h2><p>The first page brings together total sales, net profit, quantity, refund amount and order count. A monthly sales and net-profit trend is paired with category performance and sales-channel contribution.</p><ul><li>Monthly sales and net-profit trend.</li><li>Sales and net profit by product category.</li><li>Sales distribution across Store, Marketplace, Mobile App, Website and Phone Order channels.</li><li>Interactive filters for Sales Rep, City, Governorate and Order Status.</li></ul><img class="preview" src="dashboard-page-1.png" alt="Page 1 sales and payment performance dashboard"></section>
-<section><h2>Page 2 · Customers, products &amp; payment methods</h2><p>The second page shifts from the overall sales picture to customer concentration, product contribution and payment mix.</p><ul><li>Top 10 customers ranked by sales.</li><li>Sales by product.</li><li>Sales by payment method.</li><li>The same report filters remain available for segment-level exploration.</li></ul><img class="preview" src="dashboard-page-2.png" alt="Page 2 customer, product and payment analysis dashboard"></section>
-<section><h2>Analytical considerations</h2><div class="callout"><strong>Interpretation:</strong> the KPI values are rounded report displays. Their meaning depends on the Power BI model's measure definitions and the selected filter context.</div><ul><li>Use the Order Status filter to examine how status selection changes the reported results.</li><li>Refund Amount is shown as a separate KPI; it should not be assumed to be deducted from Total Sales unless the measure definition confirms that treatment.</li><li>Customer and product rankings describe recorded sales contribution, not customer lifetime value or product profitability.</li><li>The source workbook is provided as the supplied project input; it is not presented as a fully cleansed or audited dataset.</li></ul></section>
-<section><h2>Decision implications</h2><ul><li>Review the refund amount by order status, sales channel and payment method before changing refund or payment policies.</li><li>Use the Sales Rep, City, Governorate and Order Status filters to identify where reported performance differs, then validate the underlying transaction records.</li><li>Reconcile the dashboard's Total Sales, Net Profit and Refund Amount definitions before treating them as additive or netted financial measures.</li></ul><p class="note">These are follow-up analyses suggested by the report structure, not claims that a business changed its results. The displayed KPIs remain rounded report values.</p></section><section><h2>Project files</h2><p>Open the PBIX in Power BI Desktop to interact with both pages and their filters. The source workbook is included separately for transparency.</p><div class="downloads"><a href="sales-payment-customer-analysis.pbix" download>Download Power BI report ↓</a><a href="source-sales-data.xlsx" download>Download source workbook ↓</a></div><p class="note">The dashboard screenshots are included below as previews. Only the four files from the original Desktop project folder have been published.</p></section>
-<section><h2>Tools &amp; skills demonstrated</h2><p>Microsoft Power BI · Interactive Reporting · KPI Design · Sales Trend Analysis · Product &amp; Category Analysis · Customer Ranking · Payment Method Analysis · Business Filters</p></section>
-<div class="foot">Ahmed Gaber · Data Analytics Portfolio</div>
-</main></body></html>
+<body>
+<p>This duplicate dataset case study has been consolidated into the Excel data-cleaning case study. <a href="../advanced-sales-analysis/">Continue to the consolidated case study</a>.</p>
+</body>
+</html>
