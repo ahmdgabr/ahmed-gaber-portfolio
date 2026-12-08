@@ -28,7 +28,7 @@ Validated snapshot: 475 eligible non-cancelled orders; operational net sales 28,
 
 ## Other case studies
 
-- [Advanced Sales Data Cleaning & Analysis](projects/advanced-sales-analysis/) — Excel data preparation, validation and dashboard reporting.
+- [Sales Data Cleaning & Excel + Power BI Analysis](projects/advanced-sales-analysis/) — one integrated case study with Excel cleaning, validation, two-page Excel and Power BI dashboards, and their source/report files.
 - [Sales & Customer Performance](projects/sales-customer-performance/) — combined Excel and Power BI analysis of customers, products, markets and delivery operations.
 
 ## Skills and tools
