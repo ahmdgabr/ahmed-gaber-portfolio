@@ -1,28 +1,40 @@
-# Business Rules
+# Business Rules & Evidence Status
 
-The rules below describe the intended behavior implemented or partially implemented in the current SQL project. Evidence status is deliberately conservative: an object being present in a saved script is not, by itself, proof that the same version is deployed and tested.
+This document distinguishes implemented production rules from controlled tests and known accounting limitations. A saved SQL script alone is not proof of deployment; deployment evidence is summarized in [Production Deployment & Validation](production-deployment-validation.md).
 
-| ID | Rule | SQL enforcement / object | Evidence status |
+| ID | Business rule / control | SQL object | Evidence status |
 |---|---|---|---|
-| BR-001 | A posted journal entry must contain at least two lines and total debits must equal total credits. | `finance.usp_PostJournalEntry` | Procedure creation reported successful; retain posting test output. |
-| BR-002 | Posted/reversed journal entries and their lines are protected from unauthorized edits/deletes. | `finance.trg_Protect_JournalEntries`; `finance.trg_Protect_Posted_JournalEntryLines` | Trigger creation reported successful; screenshot still required. |
-| BR-003 | Each journal line must contain one positive debit or one positive credit, not both. | CHECK constraint on `finance.JournalEntryLines` | Table creation and constraint test evidence should be retained. |
-| BR-004 | Revenue recognition and cash collection are separate accounting events. | `finance.usp_PostSalesOrder`; `finance.usp_PostPayment` | Workflow implementation reported; final procedure files require version reconciliation. |
-| BR-005 | Only successful payments may be posted to the ledger. | `finance.usp_PostPayment` | Procedure workflow reported; preserve a negative test result. |
-| BR-006 | Only completed refunds may be posted, and cumulative completed refunds must not exceed the source payment. | `finance.usp_PostRefund` | Procedure workflow reported; preserve test output. |
-| BR-007 | A sales order must be posted before its COGS entry is posted. | `finance.usp_PostSalesCOGS` | Workflow validation reported; final script requires version reconciliation. |
-| BR-008 | Stock issue must not create negative stock; stock movements must be recorded. | `inventory.usp_ProcessSalesStock`; StockMovements CHECK constraints | Final validation reported 0 negative-stock rows and 325 processed orders. |
-| BR-009 | A stock movement quantity must be greater than zero and its type must be IN, OUT, or ADJUSTMENT. | CHECK constraints on `inventory.StockMovements` | Constraint definitions reported; capture the relevant SSMS evidence. |
+| BR-001 | Posted journal entries must contain at least two lines and total debits must equal total credits. | `finance.usp_PostJournalEntry` | Posting workflow is implemented; retain transaction-level posting evidence with the project test records. |
+| BR-002 | Posted/reversed journal entries and their lines are protected from unauthorized changes. | `finance.trg_Protect_JournalEntries`; `finance.trg_Protect_Posted_JournalEntryLines` | Posted journal Description mutation was blocked by the deployed header trigger (error 50021) and rolled back. |
+| BR-003 | A journal line contains one positive debit or one positive credit, not both. | CHECK constraint on `finance.JournalEntryLines` | Constraint is part of the implemented database design; see schema and constraint documentation. |
+| BR-004 | Revenue recognition and cash collection are separate events. | `finance.usp_PostSalesOrder`; `finance.usp_PostPayment` | Implemented workflow; operational sales and GL revenue still need an OrderID-level reconciliation bridge. |
+| BR-005 | Only eligible successful payments may be posted, and cumulative posted payments must not exceed the order balance. | `finance.usp_PostPayment` | Parent-order locking fix deployed. Controlled two-connection test passed on a disposable restored database; no synthetic test payments were added to production. |
+| BR-006 | Refund posting is controlled against the source payment and completion status. | `finance.usp_PostRefund` | Workflow exists. Refund accounting classification remains simplified; a dedicated contra-revenue account is recommended. |
+| BR-007 | A sales order must be posted before its COGS entry is posted. | `finance.usp_PostSalesCOGS` | Workflow exists. Duplicate ProductID lines are aggregated before stock validation; controlled shortage test passed on a disposable restored database. |
+| BR-008 | Stock issue must not create negative stock and must create movement records. | `inventory.usp_ProcessSalesStock`; stock constraints | Production snapshot reported 0 negative-stock rows; historical stock-movement dates are concentrated on one day. |
+| BR-009 | Stock movement quantity must be positive and movement type must be IN, OUT or ADJUSTMENT. | CHECK constraints on `inventory.StockMovements` | Implemented constraint design; see extracted schema/constraint inventory. |
+| BR-010 | Trial Balance includes eligible posted/reversed journal activity and excludes draft journal lines. | `finance.vw_TrialBalance` | Deployed fix; debit and credit totals both validated at 50,983,424.50. |
+| BR-011 | Cash/bank movement reporting is restricted to the modeled cash and bank accounts. | `finance.vw_CashFlow` | Deployed mapping uses account codes 1100 and 1110; 350 rows returned in post-deployment validation. This is not a formal cash-flow statement. |
 
-## Important accounting limitations
+## Approved sales and profitability reporting policy
 
-- The current refund procedure debits Sales Revenue directly. A production-grade design would normally use a dedicated sales-returns/contra-revenue account.
-- The current cash movement view must be checked against the actual cash and bank account codes before use.
-- The project is a portfolio demonstration and does not claim to implement a complete statutory accounting system.
+- Include all orders except those with status `Cancelled` in operational sales and profitability.
+- When no posted COGS journal exists for an otherwise eligible order, assign zero COGS for this report.
+- Do not remove eligible orders solely because posted COGS is missing.
+- Disclose that this assumption can overstate gross profit and gross margin.
+- Do not claim product-level gross profit until COGS is reliably allocated to ProductID.
 
+Validated snapshot: 475 eligible orders; operational net sales 28,732,065.00; posted COGS 12,603,750.25; gross profit 16,128,314.75; gross margin 56.13%.
 
-## Additional control findings from isolated validation
+## Accounting and data limitations
 
-- Payment posting must serialize at the order level, not only lock the individual payment row. A two-connection test confirmed the patched candidate definition prevents overpayment in the tested scenario.
-- COGS stock validation must aggregate requested quantity by ProductID across all order lines before comparing it with stock. A duplicate-line shortage test confirmed the patched candidate definition rejects combined demand above available quantity.
-- These two candidate fixes were validated in a disposable database only; the original database was not altered. See `02_SQL_Scripts/07_Test_Fixes_Validated/TEST_RESULTS.md`.
+- The refund procedure currently debits Sales Revenue directly. A production-grade design should normally use a dedicated sales-returns/contra-revenue account.
+- The cash/bank movement view is not a formally classified cash-flow statement.
+- Liability and equity balances are absent; the balance sheet is incomplete.
+- Operational sales of 28.732M and financial revenue of 18.942M require an OrderID-level bridge before the variance can be explained.
+- All figures are synthetic portfolio demonstration data, not actual company results.
+- The project demonstrates database and analytics controls; it is not a complete statutory accounting system.
+
+## Test scope distinction
+
+The payment concurrency and duplicate-product stock-validation scenarios were executed in a disposable restored database. Post-deployment production checks verified the deployed objects and selected outcomes, including Trial Balance reconciliation, cash/bank account scope, posted-journal mutation protection, inventory valuation and low-stock count. No synthetic payment or COGS transactions were inserted into the production database. The concurrency test was controlled and is not a high-volume stress test.
