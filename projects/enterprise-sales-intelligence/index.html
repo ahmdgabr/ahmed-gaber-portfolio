@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enterprise Sales Intelligence &amp; Financial Analytics | Ahmed Gaber</title>
+<meta name="description" content="An end-to-end SQL Server and Power BI case study covering relational database design, transactional workflows, accounting controls, inventory, reporting, validation and business recommendations.">
+<style>
+:root{--bg:#eae9e2;--paper:#f7f6ef;--ink:#303b34;--muted:#727a70;--green:#34483b;--line:#d6d9cf;--gold:#9a8054}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 Segoe UI,Arial,sans-serif}.wrap{max-width:1100px;margin:auto;padding:25px 18px 60px}.top{display:flex;justify-content:space-between;margin-bottom:20px}.top a,.textlink{color:var(--green)}a{color:var(--green)}.hero{background:linear-gradient(120deg,#182d49,#254b6b);color:white;border-radius:18px;padding:42px}.eyebrow{letter-spacing:2px;font-size:11px;color:#e0c58d}h1{font-size:clamp(30px,5vw,48px);line-height:1.13;margin:12px 0}.hero p{max-width:850px;color:#e0e8ed}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.tags span{border:1px solid #7890a4;border-radius:30px;padding:5px 11px;font-size:12px}.section{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:25px;margin-top:18px}h2{color:var(--green);margin-top:0}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.kpi{background:#e8ebe2;padding:16px;border-radius:10px}.kpi strong{display:block;font-size:25px;color:var(--green)}.kpi small,.note{color:var(--muted)}.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}li{margin:8px 0}.callout{background:#e8eee5;border-left:4px solid #718775;padding:14px;margin-top:16px}.shots img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:8px 0 20px}.downloads{display:flex;gap:10px;flex-wrap:wrap}.downloads a{background:var(--green);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-size:13px}.foot{text-align:center;color:var(--muted);padding:24px}code{background:#e9e9e1;padding:2px 5px;border-radius:4px}@media(max-width:700px){.kpis{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.hero{padding:25px}.section{padding:19px}}
+</style></head><body><main class="wrap">
+<div class="top"><a href="../../">AG. · Portfolio</a><a href="../../#projects">← Back to projects</a></div>
+<header class="hero"><div class="eyebrow">FEATURED END-TO-END CASE STUDY · SQL SERVER + POWER BI</div>
+<h1>Enterprise Sales Intelligence &amp; Financial Analytics</h1>
+<p>Designed and developed an integrated analytics solution for a synthetic multi-function business. The project connects relational database design, controlled sales and finance workflows, inventory processing, SQL reporting, semantic modeling and a four-page Power BI report—then translates validation findings into prioritized business recommendations.</p>
+<div class="tags"><span>SQL Server</span><span>Relational Database Design</span><span>T-SQL</span><span>Stored Procedures</span><span>Accounting Controls</span><span>Power BI</span><span>DAX</span><span>Data Validation</span></div></header>
+<section class="section"><h2>Project at a glance</h2><div class="kpis">
+<div class="kpi"><strong>7</strong><small>Database schemas</small></div><div class="kpi"><strong>23</strong><small>Project tables</small></div><div class="kpi"><strong>20</strong><small>SQL modules · 6 procedures, 2 triggers, 12 views</small></div><div class="kpi"><strong>97</strong><small>PK, UNIQUE, FK and CHECK constraints</small></div>
+<div class="kpi"><strong>475</strong><small>Eligible non-cancelled orders</small></div><div class="kpi"><strong>28.73M</strong><small>Operational net sales</small></div><div class="kpi"><strong>16.13M</strong><small>Gross profit under documented COGS policy</small></div><div class="kpi"><strong>4 pages</strong><small>Power BI report</small></div></div>
+<p class="note">All records and financial values are synthetic portfolio demonstration data, not actual company results. Amounts are displayed in the source dataset's reporting units; no currency is asserted.</p></section>
+<section class="section"><h2>Architecture &amp; implementation</h2><div class="two"><div><h3>Database engineering</h3><ul>
+<li>Designed a seven-schema SQL Server database spanning sales, customers, products, inventory, finance, shipping and reporting.</li>
+<li>Implemented 23 project tables with 23 primary keys, 14 unique constraints, 22 foreign keys and 38 check constraints.</li>
+<li>Built transactional procedures for sales posting, payments, refunds, journal posting, COGS and inventory processing.</li>
+<li>Added journal-entry protection triggers and reusable reporting views.</li>
+<li>Extracted live metadata and reviewed reconstructed DDL separately from executable deployment scripts.</li></ul></div><div><h3>Analytics &amp; BI</h3><ul>
+<li>Created SQL reporting outputs for sales detail, order profitability, trial balance, cash/bank movements and inventory.</li>
+<li>Built a Power BI semantic model with a separate date dimension, measures and report relationships.</li>
+<li>Developed four report pages: Executive Overview, Sales &amp; Profitability, Financial Analysis, and Inventory &amp; Operations.</li>
+<li>Reconciled report KPIs to SQL outputs and corrected product analysis to use sales rather than unsupported product-level profit.</li>
+<li>Prepared evidence and a prioritized improvement roadmap based on observed data and control gaps.</li></ul></div></div></section>
+<section class="section"><h2>Selected validation results</h2><div class="two"><div><h3>SQL production checks</h3><ul>
+<li>Trial Balance debit and credit totals reconciled at 50,983,424.50 each.</li>
+<li>Cash/bank movement view returned 350 rows using account codes 1100 and 1110.</li>
+<li>Posted journal description mutation was blocked by the protection trigger and rolled back.</li>
+<li>Payment serialization and duplicate-product stock validation passed controlled tests in an isolated restored database before the validated fixes were deployed.</li>
+<li>Inventory valuation: 9,379,672.25; low-stock products: 11.</li></ul></div><div><h3>Sales &amp; profitability scope</h3><ul>
+<li>Cancelled orders are excluded from operational sales and profitability.</li>
+<li>475 eligible orders reconcile to net sales of 28,732,065.00.</li>
+<li>Posted COGS: 12,603,750.25; gross profit: 16,128,314.75; gross margin: 56.13%.</li>
+<li>Orders without posted COGS are assigned zero COGS under the approved reporting rule.</li>
+<li>Product-level gross profit is not claimed because COGS is not allocated by ProductID.</li></ul></div></div>
+<div class="callout"><b>Important methodology:</b> The zero-COGS assumption can overstate gross profit and gross margin. It is disclosed here rather than hidden in the dashboard. Profit analysis remains at order/company grain until ProductID-level cost lineage is available.</div></section>
+<section class="section shots"><h2>Power BI report preview</h2><p>Four report pages connect executive KPIs with sales, financial and inventory analysis.</p>
+<h3>01 · Executive Overview</h3><img src="overview.png" alt="Enterprise sales executive overview dashboard">
+<h3>02 · Sales &amp; Profitability</h3><img src="sales-profitability.png" alt="Sales and profitability dashboard">
+<h3>03 · Financial Analysis</h3><img src="finance-analysis.png" alt="Financial analysis dashboard">
+<h3>04 · Inventory &amp; Operations</h3><img src="inventory-operations.png" alt="Inventory and operations dashboard"></section>
+<section class="section"><h2>Business findings &amp; recommendations</h2><ol>
+<li><b>Revenue reconciliation:</b> operational sales of 28.732M differ from financial revenue of 18.942M. Build an OrderID-level revenue bridge before treating the variance as an error or making management decisions.</li>
+<li><b>Financial completeness:</b> liability and equity balances are not populated, so the balance sheet is incomplete and must not be presented as a full financial position.</li>
+<li><b>Cost lineage:</b> implement ProductID-level COGS allocation before product profitability, margin-based pricing or product-level contribution claims.</li>
+<li><b>Inventory visibility:</b> add warehouse-level availability, reorder points, stockout exposure and safety-stock controls. Current movement timestamps are concentrated on one day and do not support long-term trend claims.</li>
+<li><b>Operational events:</b> shipment, delivery and return tables contain no event rows. Populate these processes from genuine source events before adding fulfilment or returns trend reporting.</li>
+<li><b>Accounting design:</b> consider a dedicated contra-revenue account for refunds and explicit payment-method-to-account mapping.</li></ol>
+<p>Recommendations are framed for the modeled demonstration business and are not claims about a real organization.</p></section>
+<section class="section"><h2>Known limitations &amp; professional disclosures</h2><ul>
+<li>All data is synthetic and intended for portfolio demonstration.</li>
+<li>Operational sales and financial revenue still require an OrderID-level reconciliation bridge.</li>
+<li>Liability/equity balances are absent; the balance sheet is incomplete.</li>
+<li>Missing posted COGS is treated as zero under the approved assumption; gross margin may be overstated.</li>
+<li>Product-level profitability is not supported without ProductID-level COGS lineage.</li>
+<li>Cash/bank movements are not a formally classified cash-flow statement.</li>
+<li>SQL reporting date/fact tables are empty; the Power BI date dimension is a separate semantic-model object.</li>
+<li>Shipment, delivery and return event records are absent; stock movement history is concentrated on one day.</li>
+<li>Concurrency evidence is a controlled two-connection test, not a high-volume stress test.</li></ul></section>
+<section class="section"><h2>Tools &amp; skills demonstrated</h2><p>Microsoft SQL Server · T-SQL · Relational Modeling · ERD · Constraints &amp; Indexes · Stored Procedures · Triggers · Transaction Management · Double-Entry Accounting Fundamentals · Inventory Controls · SQL Views · Data Validation · Power BI · DAX · Semantic Modeling · KPI Reconciliation · Business Recommendations.</p></section>
+<div class="foot">Ahmed Gaber · Data Analytics Portfolio · Enterprise Sales Intelligence</div></main></body></html>
