@@ -1,6 +1,6 @@
 # SQL Source Guide
 
-This folder publishes the project's SQL source files for review. It is an evidence-oriented source archive, not a one-click installation package.
+This folder publishes 61 SQL source files for review. It is an evidence-oriented source archive, not a one-click installation package.
 
 ## Folder map
 - 01_Schemas — seven logical schema definitions.

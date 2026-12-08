@@ -2,10 +2,12 @@
 
 ## Public deliverables
 - Case study page: index.html
+- Consolidated four-page technical report PDF: documentation/EnterpriseSalesDB_Technical_Project_Report.pdf
 - Power BI report: powerbi.pbix
 - Dashboard screenshots: overview.png, sales-profitability.png, finance-analysis.png, inventory-operations.png
 - Model evidence: assets/powerbi-model-relationships.png
-- SQL source archive: source-scripts/
+- SQL source archive: source-scripts/ (61 SQL files)
+- Updated one-page CV: repository assets/Ahmed-Gaber-CV.pdf
 - Technical documentation: documentation/
 - Test evidence: testing/
 
