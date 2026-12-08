@@ -357,3 +357,14 @@ body.theme-dark .footer .brand{color:#e7ece4}
 body.theme-dark .nav-links{background:#28342c}
 @media(max-width:760px){.nav-actions{margin-left:auto;margin-right:8px}.nav-cv{display:inline-block}.snapshot-grid{gap:16px}.project-filters{margin-top:-8px}.contact-direct{max-width:none}}
 @media(prefers-reduced-motion:reduce){.project-card,.filter-button,.button{transition:none!important}}
+
+/* QA fixes: desktop navigation, narrow-screen overflow and consistent cards */
+@media(min-width:761px){.menu-toggle{display:none!important}}
+html,body{max-width:100%;overflow-x:clip}
+img,svg,video,canvas{max-width:100%}
+.project-grid,.project-card,.project-thumbnail{min-width:0}
+.project-card p,.project-info h3{overflow-wrap:anywhere}
+@media(max-width:760px){.container{width:calc(100% - 32px);max-width:560px}.nav{min-width:0}.hero h1{font-size:clamp(36px,11vw,47px);letter-spacing:-2px}.hero-card{min-width:0}.snapshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-filters{max-width:100%}.project-card{width:100%;min-width:0}.project-thumbnail{width:100%}.contact-inner,.contact-form{min-width:0}.contact-form input,.contact-form textarea{max-width:100%}}
+.project-thumbnail img{filter:saturate(.72) contrast(.97)}
+.project-thumbnail:hover img,.project-thumbnail:focus-visible img{filter:saturate(.9) contrast(1)}
+.project-thumbnail[data-preview-label]::before{content:attr(data-preview-label);position:absolute;z-index:1;top:12px;left:12px;max-width:calc(100% - 24px);padding:7px 10px;border-radius:5px;background:rgba(38,51,45,.88);color:#fff;font:700 9px/1.3 "DM Sans",sans-serif;letter-spacing:.8px}
