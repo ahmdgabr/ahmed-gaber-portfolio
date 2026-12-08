@@ -3,6 +3,7 @@
 The documents below describe the current release, database design, analytics model, validation evidence and improvement opportunities. Historical audit reports are retained for traceability; the current production deployment report and release manifest are the source of truth for final status.
 
 ## Core project documentation
+- [Technical Project Report (PDF)](EnterpriseSalesDB_Technical_Project_Report.pdf) — consolidated project and validation summary.
 - [Project Overview](project-overview.md) — objective, architecture, validated KPI snapshot, scope and limitations.
 - [Business Rules](business-rules.md) — business logic, enforcement objects and evidence status.
 - [Data Dictionary](data-dictionary.md) — live database tables, columns and definitions.
