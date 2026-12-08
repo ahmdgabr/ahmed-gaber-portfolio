@@ -43,3 +43,9 @@ The public SQL archive includes the schema, selected table, procedure, view, ana
 - Shipment, delivery and return event data are absent.
 - Inventory movement history is concentrated on one day.
 - Isolated concurrency tests are controlled tests, not stress tests.
+
+## Final artifact checksums
+- PBIX SHA-256: AE6F03D11754FD0595805CF086EB82294AD72BAE6FC0E6E04788E671FF0870A0 (3,985,720 bytes).
+- Complete public ZIP SHA-256: F5C75AEEE7308E2810C629DEB3789414556BAE1633216C6117190676C4D73C5C (6,717,598 bytes).
+- Technical report PDF SHA-256: EAF615875A57753BD0A6EC4BAB16A4854990A04E1C9676E29A177D6DB1ADA826 (121,395 bytes).
+- Updated CV SHA-256: C127A74476281BF58D8B047B17D821CA5652D131CAE3050BBC8FCAAD8EF9A2E3 (67,852 bytes).
