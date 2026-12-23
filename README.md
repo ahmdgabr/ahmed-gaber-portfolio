@@ -6,32 +6,27 @@ A responsive portfolio website showcasing Data Analytics and Business Intelligen
 **LinkedIn:** https://www.linkedin.com/in/0ahmed-gaber10/  
 **GitHub:** https://github.com/ahmdgabr
 
-## Case studies
+## Selected case studies
 
 1. **[Enterprise Sales Intelligence & Financial Analytics](projects/enterprise-sales-intelligence/)** — SQL Server database design, relational modeling, T-SQL business analysis, finance and inventory workflows, accounting controls, reporting views, validation, and a four-page Power BI report.
 2. **[Federal Workforce Intelligence & HR Analytics](projects/federal-workforce-intelligence/)** — Python ETL, Parquet profiling, SQL Server analytical modeling, data quality, workforce and HR analytics, and four Tableau dashboards built from public OPM data.
-3. **[Advanced Sales Data Cleaning & Analysis](projects/advanced-sales-analysis/)** — Excel and Power BI data preparation, duplicate handling, validation, pivot-based analysis, and dashboard reporting.
-4. **[Sales & Customer Performance Analysis](projects/sales-customer-performance/)** — Excel and Power BI reporting across 3,457 orders, five markets, customer and product records, and delivery operations.
+3. **[Sales & Customer Performance Analysis](projects/sales-customer-performance/)** — Excel and Power BI reporting across 3,457 orders, five markets, customer and product records, and delivery operations.
+
+**Additional project:** [Advanced Sales Data Cleaning & Analysis](projects/advanced-sales-analysis/) — Excel and Power BI data preparation, duplicate handling, validation, pivot-based analysis, and dashboard reporting.
 
 ## Skills and tools
 
-**Microsoft Excel:** data cleaning, data preparation, formulas, lookup functions, PivotTables, pivot-based analysis, charts, data validation, source reconciliation, sales/customer/payment/operational analysis, dashboard development.
+**Microsoft Excel:** cleaned and validated 6,080 sales rows, removed 80 duplicate rows, prepared 6,000 records, and built PivotTable-based analysis and a two-page dashboard in the Advanced Sales Data Cleaning project.
 
-**Power BI:** Power Query, data transformation, data modeling, relationships, semantic models, DAX measures, KPI design, interactive reports, sales and customer dashboards, financial reporting, profitability analysis, Power BI Desktop, PBIX.
+**Power BI:** used Power Query, data relationships, DAX measures, KPI visuals, and interactive reports across the Sales & Customer Performance and Enterprise Sales Intelligence projects.
 
-**SQL Server and T-SQL:** SQL Server Management Studio (SSMS), database and schema design, relational modeling, staging tables, keys, constraints, joins, filtering, aggregations, subqueries, CASE, CTEs, ROW_NUMBER, LAG, views, stored procedures, triggers, transactions, validation, reconciliation.
+**SQL Server and T-SQL:** designed a seven-schema relational database with 23 tables; used joins, CTEs, window functions, views, stored procedures, triggers, transactions, constraints, and reconciliation queries in Enterprise Sales Intelligence.
 
-**Python and ETL:** Python scripting, pandas, PyArrow, pyodbc, JupyterLab, CSV, Parquet, schema inspection, data-type assessment, profiling, batch processing, extraction, transformation, SQL Server staging loads, source-to-target and row-count validation, ETL documentation.
+**Python and ETL:** used Python, pandas, PyArrow, and pyodbc to inspect OPM Parquet sources, profile fields, process data in batches, load SQL Server staging tables, and validate source-to-target row counts in Federal Workforce Intelligence.
 
-**Tableau:** Tableau Desktop, data-source connections, relationships, calculated fields, KPI cards, filters, time-series analysis, workforce profiling, agency and occupational analysis, pay and grade analysis, accessions and separations analysis, dashboard navigation, multi-page dashboards, dashboard QA.
+**Tableau:** built four workforce dashboard pages with KPI cards, filters, calculated fields, agency and occupational breakdowns, pay coverage, accessions, and separations analysis using public OPM data in Federal Workforce Intelligence.
 
-**Data analytics and quality:** exploratory data analysis, data cleaning, data preparation, data profiling, missing-value analysis, duplicate analysis, candidate-key testing, grain analysis, fact/dimension modeling, KPI definition, metric validation, reconciliation, documentation, trend analysis, segmentation, data storytelling, recommendations.
-
-**Business and domain analytics:** HR analytics, workforce analytics, public-sector workforce data, OPM Federal Workforce Data, employment snapshots, personnel actions, hiring, accessions, separations, agency and occupational analysis, sales, customers, products, markets, payments, inventory, revenue, profitability, financial and operational reconciliation, higher-education domain awareness.
-
-**Presentation and communication:** Microsoft PowerPoint, Slide Master, custom layouts, consistent branding, executive-slide structure, message hierarchy, concise reporting, explaining assumptions and limitations.
-
-**Development and publishing:** Git, GitHub, GitHub Pages, HTML, CSS, vanilla JavaScript, responsive website structure, technical documentation, README files, version control, portfolio QA.
+**Analytics, modeling and data quality:** applied grain analysis, fact/dimension modeling, data profiling, missing-value and duplicate checks, candidate-key testing, KPI definition, metric validation, financial reconciliation, and documented limitations across the SQL Server and OPM workforce projects.
 
 ## Profile
 
