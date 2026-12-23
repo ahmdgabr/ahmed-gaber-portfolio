@@ -1,44 +1,38 @@
 # Ahmed Gaber — Data Analyst Portfolio
 
-A responsive portfolio website built with HTML, CSS and vanilla JavaScript, hosted on GitHub Pages.
+A responsive portfolio website built with HTML, CSS, and vanilla JavaScript, hosted on GitHub Pages.
 
 **Live portfolio:** https://ahmdgabr.github.io/ahmed-gaber-portfolio/  
-**LinkedIn:** https://www.linkedin.com/in/0ahmed-gaber-10  
+**LinkedIn:** https://www.linkedin.com/in/0ahmed-gaber-10/  
 **GitHub:** https://github.com/ahmdgabr
 
-## Featured project — 01
+## Case studies
 
-### Enterprise Sales Intelligence & Financial Analytics
-
-An end-to-end SQL Server and Power BI case study covering relational database design, transactional workflows, accounting controls, inventory processing, reporting, data validation, KPI reconciliation and business recommendations.
-
-- Seven SQL Server schemas and 23 project tables.
-- 20 reviewed programmable modules: six stored procedures, two triggers and 12 views.
-- 97 constraints across primary keys, unique constraints, foreign keys and checks.
-- Five validated SQL fixes deployed after isolated validation and verified backup.
-- Four-page Power BI report with a downloadable PBIX.
-- Published SQL source archive, technical documentation, test evidence, four dashboard screenshots and semantic-model relationship image.
-
-**Open the [Enterprise Sales case study](projects/enterprise-sales-intelligence/).**  
-**[Download the Power BI report](projects/enterprise-sales-intelligence/powerbi.pbix)** · **[Download complete project ZIP](projects/enterprise-sales-intelligence/EnterpriseSalesDB_Public_Release.zip)** · **[Download the technical PDF](projects/enterprise-sales-intelligence/documentation/EnterpriseSalesDB_Technical_Project_Report.pdf)** · **[Browse SQL source files](projects/enterprise-sales-intelligence/source-scripts/)** · **[Read technical documentation](projects/enterprise-sales-intelligence/documentation/)**
-
-Validated snapshot: 475 eligible non-cancelled orders; operational net sales 28,732,065.00; posted COGS 12,603,750.25; gross profit 16,128,314.75 under the documented missing-COGS-is-zero assumption.
-
-**Important:** All data and values are synthetic demonstration data. Missing posted COGS is treated as zero and may overstate gross profit and margin. Liability/equity balances are absent, so the balance sheet is incomplete. Product-level gross profit is not claimed without ProductID-level COGS lineage. Cash/bank movements are not a formally classified cash-flow statement.
-
-## Other case studies
-
-- [Sales Data Cleaning & Excel + Power BI Analysis](projects/advanced-sales-analysis/) — one integrated case study with Excel cleaning, validation, two-page Excel and Power BI dashboards, and their source/report files.
-- [Sales & Customer Performance](projects/sales-customer-performance/) — combined Excel and Power BI analysis of customers, products, markets and delivery operations.
+1. **[Advanced Sales Data Cleaning & Analysis](projects/advanced-sales-analysis/)** — Excel and Power BI data preparation, duplicate handling, validation, pivot-based analysis, and dashboard reporting.
+2. **[Sales & Customer Performance Analysis](projects/sales-customer-performance/)** — Excel and Power BI reporting across 3,457 orders, five markets, customer and product records, and delivery operations.
+3. **[Enterprise Sales Intelligence & Financial Analytics](projects/enterprise-sales-intelligence/)** — SQL Server relational database design, transactional workflows, accounting controls, inventory, analytical views, and a four-page Power BI report.
+4. **[Federal Workforce Intelligence & HR Analytics](projects/federal-workforce-intelligence/)** — Python ETL and Parquet profiling, SQL Server analytical modeling, workforce data quality, and four Tableau dashboards built from public OPM data.
 
 ## Skills and tools
 
-Microsoft Excel · Power BI · Power Query · DAX · SQL Server · T-SQL · Relational Database Design · Data Cleaning · Data Validation · KPI Reporting · Data Visualization · Foundational Python
+**BI and reporting:** Microsoft Excel, Power BI, Power Query, DAX, Tableau, KPI design, dashboard development, data visualization.
+
+**Presentation:** Microsoft PowerPoint, Slide Master, custom layouts, and executive-slide formatting.
+
+**Database and analytics engineering:** SQL Server, T-SQL, relational database design, fact and dimension modeling, staging, views, stored procedures, triggers, constraints, CTEs, window functions, ETL, and data validation.
+
+**Python and data quality:** Python scripting, pandas, PyArrow, Parquet profiling, batch processing, pyodbc, source-count reconciliation, data profiling, and documentation.
+
+**Business analysis:** Sales and profitability analysis, workforce and HR analytics, agency and occupational segmentation, trend analysis, financial reconciliation, and evidence-based recommendations.
 
 ## Profile
 
-Based in Egypt and available for remote work. Graduated from the Faculty of Law in 2025. English level: B1. The portfolio presents project work and practical skills without implying unverified employment history or certifications.
+Based in Egypt · Available for remote work. Bachelor of Laws (LL.B.), Faculty of Law, graduated 2025.
+
+The portfolio presents independent project work and demonstrated technical capabilities. It does not imply unverified employment history, professional certifications, or proficiency levels.
 
 ## Data and security
 
-Public materials exclude database backups, credentials, connection strings, local server/device details and private working files. SQL source files are provided for review and learning, not as a turnkey production installer; see the SQL Source Guide before execution.
+Public materials exclude raw source data files, database backups, credentials, passwords, local server/device details, and private working files. Selected SQL and Python scripts are included for review. They are not a turnkey production installer; review configuration and dependencies before execution.
+
+The Tableau workbook for the Federal Workforce project remains a local working artifact because its live data source references a local SQL Server instance. Public dashboard previews and a walkthrough video are provided instead of a non-portable workbook file.
