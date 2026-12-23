@@ -3,7 +3,7 @@
 
 Egypt · Available for remote work · +20 102 157 7710 · 0ahmedgaber10@gmail.com  
 Portfolio: https://ahmdgabr.github.io/ahmed-gaber-portfolio/  
-LinkedIn: https://www.linkedin.com/in/0ahmed-gaber-10/ · GitHub: https://github.com/ahmdgabr
+LinkedIn: https://www.linkedin.com/in/0ahmed-gaber10/ · GitHub: https://github.com/ahmdgabr
 
 ## PROFESSIONAL SUMMARY
 
@@ -62,5 +62,5 @@ Graduated 2025
 ## CONTACT
 
 Egypt · Available for remote data analytics opportunities  
-0ahmedgaber10@gmail.com · https://www.linkedin.com/in/0ahmed-gaber-10/  
+0ahmedgaber10@gmail.com · https://www.linkedin.com/in/0ahmed-gaber10/  
 Portfolio: https://ahmdgabr.github.io/ahmed-gaber-portfolio/ · GitHub: https://github.com/ahmdgabr
