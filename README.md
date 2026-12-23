@@ -1,6 +1,6 @@
-# Ahmed Gaber — Data Analyst Portfolio
+# Ahmed Gaber — Data Analyst & BI Analyst Portfolio
 
-A responsive portfolio website built with HTML, CSS, and vanilla JavaScript, hosted on GitHub Pages.
+A responsive portfolio website showcasing Data Analytics and Business Intelligence projects, built with HTML, CSS, and vanilla JavaScript, hosted on GitHub Pages.
 
 **Live portfolio:** https://ahmdgabr.github.io/ahmed-gaber-portfolio/  
 **LinkedIn:** https://www.linkedin.com/in/0ahmed-gaber10/  
